@@ -1,1 +1,4 @@
 1. TLS Handshake
+2. Load Balancer
+3. JWT
+4. Firewalls
