@@ -1,9 +1,0 @@
-1. TLS Handshake
-2. Load Balancer
-3. JWT
-4. Firewalls
-5. API Gateways
-6. Characteristics of DS
-7. Network Basics
-8. DNS
-9. Caching
